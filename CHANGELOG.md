@@ -2,7 +2,7 @@
 
 All notable changes to QuickShot are listed here. Versions follow [Semantic Versioning](https://semver.org).
 
-## [Unreleased] — 0.2.0 (first public release)
+## [0.2.0] — 2026-11-27 (first public release)
 ### Added
 - Licence keys: activate with `quickshot activate <KEY>` or from the tray menu.
 - Unlicensed copies show a small on-screen label and watermark exported screenshots; no features are locked.
