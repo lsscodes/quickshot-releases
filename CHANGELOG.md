@@ -2,6 +2,17 @@
 
 All notable changes to QuickShot are listed here. Versions follow [Semantic Versioning](https://semver.org).
 
+## [0.2.1] — 2026-11-27
+### Security
+- "Update to vX" only ever opens `https://github.com/lsscodes/quickshot-releases/releases/…`; links of any other kind are refused on every platform.
+- Releases include `SHA256SUMS` so downloads can be verified (see README).
+- Release builds are produced by pinned, audited build tooling.
+- Startup entry and keyboard-shortcut commands are now correctly quoted, whatever the install path.
+- Temporary screenshot files are always deleted; the clipboard helper limits and times out paste requests.
+- `quickshot activate` can read the key from the keyboard, so it doesn't appear in the process list; the licence file is readable only by you.
+### Changed
+- Smaller, optimised binaries (about half the size).
+
 ## [0.2.0] — 2026-11-27 (first public release)
 ### Added
 - Licence keys: activate with `quickshot activate <KEY>` or from the tray menu.

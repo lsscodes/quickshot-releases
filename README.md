@@ -59,17 +59,34 @@ licensed forever. Newer builds then show a friendly "updates expired" label (no 
 
 ### Activate
 
-Paste your key into a terminal (nothing is sent anywhere; the key is checked on your machine):
+Run the command in a terminal and paste your key when prompted (nothing is sent anywhere; the key is checked
+on your machine). Typing the key as an argument also works, but other users on the machine can then see it in
+the process list, so the prompt is preferred.
 
 ```sh
-quickshot activate QS1-XXXXX-XXXXX-...
+quickshot activate                 # prompts: Paste licence key:
 quickshot license                  # shows who it is licensed to and the updates date
 ```
 
-- Windows: `quickshot.exe activate <KEY>` from the folder you unzipped to
-- macOS: `/Applications/QuickShot.app/Contents/MacOS/quickshot activate <KEY>`
+- Windows: `quickshot.exe activate` from the folder you unzipped to
+- macOS: `/Applications/QuickShot.app/Contents/MacOS/quickshot activate`
 
 Then choose About in the tray menu to confirm. `quickshot deactivate` removes the key again.
+
+## Verify your download
+
+Every release has a `SHA256SUMS` file listing the SHA-256 checksum of each download. Put it in the same folder
+as the files you downloaded and check them:
+
+```sh
+sha256sum -c SHA256SUMS --ignore-missing     # Linux
+shasum -a 256 -c SHA256SUMS --ignore-missing # macOS
+```
+
+PowerShell on Windows: `(Get-FileHash .\quickshot-windows-x86_64.zip).Hash` and compare it with the matching
+line in `SHA256SUMS`. Each file must report `OK` (or match). The checksums protect against a damaged or
+swapped download from a mirror; they are published next to the files, so they do not protect against someone
+who controls this repository. Only download from this repository's Releases page.
 
 ## Updates
 
