@@ -2,6 +2,13 @@
 
 All notable changes to QuickShot are listed here. Versions follow [Semantic Versioning](https://semver.org).
 
+## [0.2.2] — 2026-11-29
+### Added
+- A proper **About** window from the tray menu: version, who the copy is licensed to and the updates date, plus a "Check for updates" button.
+- **Enter licence…** opens the same window with a box to paste your key and an **Activate** button; no terminal needed. **Remove licence…** is there too.
+### Fixed
+- Linux: the tray menu items "Enter licence…", "About" and "Update to vX…" did nothing when clicked.
+
 ## [0.2.1] — 2026-11-27
 ### Security
 - "Update to vX" only ever opens `https://github.com/lsscodes/quickshot-releases/releases/…`; links of any other kind are refused on every platform.

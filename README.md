@@ -53,25 +53,26 @@ QuickShot is free to use. Every feature works without a licence. An unlicensed c
 "Unlicensed copy" label on screen and adds a small "QuickShot · unlicensed" watermark to the bottom-right
 corner of exported images.
 
-**Licences to remove it will be on sale soon.** A licence is a key tied to your name and email. It includes a
+**Buy a licence at <PORTAL_URL> to remove it.** A licence is a key tied to your name and email. It includes a
 period of updates; if that period ends, your copy keeps working and builds from before the end date stay fully
 licensed forever. Newer builds then show a friendly "updates expired" label (no watermark) until you renew.
 
 ### Activate
 
-Run the command in a terminal and paste your key when prompted (nothing is sent anywhere; the key is checked
-on your machine). Typing the key as an argument also works, but other users on the machine can then see it in
-the process list, so the prompt is preferred.
+Choose **Enter licence…** in the tray menu, paste your key and click **Activate**. The key is checked on your
+machine; nothing is sent anywhere. **About** in the tray menu shows who it is licensed to and the updates
+date, and can remove the licence again.
+
+From a terminal (handy over SSH or in scripts), run the command and paste your key when prompted:
 
 ```sh
 quickshot activate                 # prompts: Paste licence key:
 quickshot license                  # shows who it is licensed to and the updates date
+quickshot deactivate               # removes the key
 ```
 
 - Windows: `quickshot.exe activate` from the folder you unzipped to
 - macOS: `/Applications/QuickShot.app/Contents/MacOS/quickshot activate`
-
-Then choose About in the tray menu to confirm. `quickshot deactivate` removes the key again.
 
 ## Verify your download
 
